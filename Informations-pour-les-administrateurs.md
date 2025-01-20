@@ -1,3 +1,4 @@
+### Introduction
 Voici quelque informations importante à prendre en compte pour les administrateurs des serveurs Minecraft qui utiliserons se plugin.
 > Pour toute questions, merci de crée une issues.
 
