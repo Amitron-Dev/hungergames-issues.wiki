@@ -8,6 +8,8 @@ Voici une liste exhaustive des commandes uniquement crées pour les administrate
 * /admin setcapitole : permet d'initialisé le spawn principale du serveur.
 * /admin setspawn : permet d'initialisé le spawn du serveur ou les joueurs seront téléporté pour le première connexion, temps qu'il n'ont pas sélectionné de district avec le pnj qui devras être mis a cet endroit. Lors de la sélection du district, le joueur sera téléporté au capitole.
 * /admin info <joueur> : donne les informations d'un joueur qui doit c'etre connecté au moins une fois au serveur et qui dois avoir choisis un district.
+* /admin district <numéro de district> : Téleportation admin au différents districts
+* /admin setdistrict <numéro de district> : permet de configurer les spawns des districts.
 
 ***
 
