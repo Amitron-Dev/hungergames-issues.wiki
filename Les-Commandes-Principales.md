@@ -10,6 +10,7 @@ Voici une liste exhaustive des commandes uniquement crées pour les administrate
 * /admin info <joueur> : donne les informations d'un joueur qui doit c'etre connecté au moins une fois au serveur et qui dois avoir choisis un district.
 * /admin district <numéro de district> : Téleportation admin au différents districts
 * /admin setdistrict <numéro de district> : permet de configurer les spawns des districts.
+* /admin resetarene : réinitialise le monde arene
 
 ***
 
